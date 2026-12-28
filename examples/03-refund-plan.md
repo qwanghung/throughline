@@ -6,37 +6,37 @@
 
 **Phase 1**
 
-> **Agent:** Who are you trying to convince with this?
+> **Beamline:** Who are you trying to convince with this?
 >
 > **Designer:** The client's Head of Retail Ops. Their regional managers will be in the meeting too.
 >
-> **Agent:** For a Head of Ops I'd assume they know store operations, the refund policy and staff turnover by heart, and care most about queue time and errors. Right? Also, what do you want from them in this meeting: a decision, or just alignment?
+> **Beamline:** For a Head of Ops I'd assume they know store operations, the refund policy and staff turnover by heart, and care most about queue time and errors. Right? Also, what do you want from them in this meeting: a decision, or just alignment?
 >
 > **Designer:** Yes, and add training cost; they hate retraining. I want them to approve a pilot.
 
 **Phase 2**
 
-> **Agent:** What's the one thing they must believe for them to approve the pilot?
+> **Beamline:** What's the one thing they must believe for them to approve the pilot?
 >
 > **Designer:** That the new flow is faster and cashiers can learn it easily, and also that it reduces errors, and that it looks more modern…
 >
-> **Agent:** Which of those does the decision hang on? "Modern" isn't on their list of cares.
+> **Beamline:** Which of those does the decision hang on? "Modern" isn't on their list of cares.
 >
 > **Designer:** That cashiers can handle refunds alone, without retraining.
 >
-> **Agent:** Conviction: "Head of Ops will approve a one-store pilot once they believe cashiers can finish normal refunds alone without retraining." Through line: "a cashier can finish any normal refund alone." Here are the questions they'll be asking, ranked… *(the table below)*. Anything missing?
+> **Beamline:** Conviction: "Head of Ops will approve a one-store pilot once they believe cashiers can finish normal refunds alone without retraining." Through line: "a cashier can finish any normal refund alone." Here are the questions they'll be asking, ranked… *(the table below)*. Anything missing?
 
 **Phase 3**
 
-> **Agent:** Q1 first: "Will I have to retrain 400 cashiers?" What do you have?
+> **Beamline:** Q1 first: "Will I have to retrain 400 cashiers?" What do you have?
 >
 > **Designer:** It's pretty intuitive.
 >
-> **Agent:** That's an opinion, the bottom rung. They'll want to see it happen. Did any new cashiers try it?
+> **Beamline:** That's an opinion, the bottom rung. They'll want to see it happen. Did any new cashiers try it?
 >
 > **Designer:** In testing, all three new hires finished a refund without help on the first try.
 >
-> **Agent:** Good: direct observation, n = 3. I'll write it as "3 of 3 new hires" and keep the small sample visible.
+> **Beamline:** Good: direct observation, n = 3. I'll write it as "3 of 3 new hires" and keep the small sample visible.
 
 ## The plan at the end of phase 3
 

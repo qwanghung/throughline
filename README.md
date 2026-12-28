@@ -2,17 +2,9 @@
 
 A Claude skill that helps designers explain their work so people get it, believe it and care about it. It plans with you first, and only writes once you approve the plan. Works in English and Vietnamese.
 
-## Install
+## Get it
 
-**Claude Code**
-
-```bash
-git clone https://github.com/qwanghung/throughline.git ~/.claude/skills/beamline
-```
-
-Start a new session.
-
-**Claude.ai / Claude Desktop:** zip this folder, then go to Settings → Capabilities → Skills, upload the zip and turn it on.
+Add Beamline from Claude's plugin directory, then start a new session.
 
 ## Use
 
@@ -42,7 +34,7 @@ Tip: paste your existing doc or link in step 1, and it fills in most of the plan
 ## What's inside
 
 - `SKILL.md`: the workflow: audience → conviction → plan → write → refine
-- `references/`: audience card, the six-step outline, hook writing (`hooks.md`), questions that move the needle, value-per-minute rules for cutting, rationale tables, English and Vietnamese writing patterns, orphan fixing (`orphans.md`), formats
+- `references/`: audience card, the six-step outline, hook writing, questions that move the needle, value-per-minute rules for cutting, rationale tables, English and Vietnamese writing patterns, orphan fixing, formats
 - `examples/`: a decision pitch (refund flow, in English and Vietnamese) and a real showcase dry run (`04-dry-run-glass-and-light.md`)
 
 ## Privacy
@@ -51,7 +43,7 @@ Beamline has no server and sends nothing to the author. It saves your plan and y
 
 ## Help
 
-- **It doesn't respond to `/beamline`:** start a new session after installing. If you installed it as a plugin, try `/beamline:beamline`.
+- **It doesn't respond to `/beamline`:** start a new session, then try `/beamline:beamline`.
 - **It picked up an old plan:** it resumes from `pitch-plan.md` in your working folder. Move or delete that file to start fresh.
 - **Something else:** [open an issue](https://github.com/qwanghung/throughline/issues).
 - **Security problem:** [report it privately](https://github.com/qwanghung/throughline/security/advisories/new).

@@ -55,10 +55,10 @@ Browsers that don't support `balance` or `pretty` wrap normally, so the baseline
 
 1. **Rewrite**, when the words are yours to change. Add, drop or swap one word so the last line fills, without changing the meaning or adding filler. Often a shorter synonym earlier in the sentence pulls the orphan up, or a more exact word at the end pushes a second word down. This is the best fix: it works at every width.
 2. **Glue** the last words together with a non-breaking space, so they wrap as a unit:
-   - English: between the last two words. "where the two&nbsp;meet"
-   - Vietnamese: between the syllables of the last word, and between it and the word before. "phục vụ&nbsp;người&nbsp;dùng". Keep the glued run under about 15 characters, or it can overflow on a phone.
-   - Also keep together a number and its unit ("30&nbsp;phút", "12&nbsp;px"), a title and a name ("anh&nbsp;Minh"), and a closing particle with its word ("nhé", "ạ").
-   - In HTML and Markdown, write `&nbsp;`. In Figma and plain text, use the character U+00A0.
+   - English: between the last two words. "where the two[nbsp]meet"
+   - Vietnamese: between the syllables of the last word, and between it and the word before. "phục vụ[nbsp]người[nbsp]dùng". Keep the glued run under about 15 characters, or it can overflow on a phone.
+   - Also keep together a number and its unit ("30[nbsp]phút", "12[nbsp]px"), a title and a name ("anh[nbsp]Minh"), and a closing particle with its word ("nhé", "ạ").
+   - In HTML and Markdown, use the named entity for a non-breaking space (nbsp). In Figma and plain text, use the character U+00A0. The examples here show it as [nbsp].
 3. **Let the browser balance it**: make sure the word-breaking baseline above is on the page.
 
 Don't glue inside code, URLs, file names or anything a reader might copy.
@@ -82,5 +82,5 @@ Don't glue inside code, URLs, file names or anything a reader might copy.
 Report like this:
 
 > Fixed 6 orphans (2 rewritten, 3 glued, 1 balanced by CSS). Checked at 375, 768 and 1280 px; none left.
-> - h2 "Five moments in the life of a glass card": "card" alone at 375 px → glued "glass&nbsp;card"
+> - h2 "Five moments in the life of a glass card": "card" alone at 375 px → glued "glass[nbsp]card"
 > - p "Light stays quiet…": "it." alone at 1280 px → rewrote "it opens into colour" to "it blooms into colour"
