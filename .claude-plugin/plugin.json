@@ -1,0 +1,14 @@
+{
+  "name": "throughline",
+  "displayName": "Throughline",
+  "version": "1.0.0",
+  "description": "Plan and write design pitches, rationales and showcase pieces that land. Pins down the audience first, then writes. English and Vietnamese.",
+  "author": {
+    "name": "qwanghung",
+    "url": "https://github.com/qwanghung"
+  },
+  "homepage": "https://github.com/qwanghung/throughline",
+  "repository": "https://github.com/qwanghung/throughline",
+  "license": "MIT",
+  "keywords": ["design", "pitch", "presentation", "design-rationale", "writing", "vietnamese"]
+}
