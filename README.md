@@ -25,6 +25,12 @@ Start a new session.
 
 Tip: paste your existing doc or link in step 1, and it fills in most of the plan for you.
 
+## Try these
+
+- "Help me pitch this refund flow to my client's Head of Ops. They need to approve it this week."
+- "/beamline hook a design language built on glass and light, for designers who care about craft"
+- "/beamline review pitch.md"
+
 ## Other commands
 
 - `/beamline hook <topic>`: just the opening. One-line hooks for your slide or doc title, plus three-beat openings, made for your audience, in the spirit of an elevator pitch or a TED-style talk
@@ -38,6 +44,17 @@ Tip: paste your existing doc or link in step 1, and it fills in most of the plan
 - `SKILL.md`: the workflow: audience → conviction → plan → write → refine
 - `references/`: audience card, the six-step outline, hook writing (`hooks.md`), questions that move the needle, value-per-minute rules for cutting, rationale tables, English and Vietnamese writing patterns, orphan fixing (`orphans.md`), formats
 - `examples/`: a decision pitch (refund flow, in English and Vietnamese) and a real showcase dry run (`04-dry-run-glass-and-light.md`)
+
+## Privacy
+
+Beamline has no server and sends nothing to the author. It saves your plan and your finished piece as files in your working folder, and those can include names you give it. See [PRIVACY.md](PRIVACY.md).
+
+## Help
+
+- **It doesn't respond to `/beamline`:** start a new session after installing. If you installed it as a plugin, try `/beamline:beamline`.
+- **It picked up an old plan:** it resumes from `pitch-plan.md` in your working folder. Move or delete that file to start fresh.
+- **Something else:** [open an issue](https://github.com/qwanghung/throughline/issues).
+- **Security problem:** [report it privately](https://github.com/qwanghung/throughline/security/advisories/new).
 
 ## Built on
 

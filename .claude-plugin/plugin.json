@@ -1,7 +1,7 @@
 {
   "name": "beamline",
   "displayName": "Beamline",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan and write design pitches, rationales and showcase pieces that land. Pins down the audience first, then writes. English and Vietnamese.",
   "author": {
     "name": "qwanghung",
@@ -10,5 +10,15 @@
   "homepage": "https://github.com/qwanghung/throughline",
   "repository": "https://github.com/qwanghung/throughline",
   "license": "MIT",
-  "keywords": ["design", "pitch", "presentation", "design-rationale", "writing", "vietnamese"]
+  "keywords": [
+    "design",
+    "pitch",
+    "presentation",
+    "design-rationale",
+    "writing",
+    "vietnamese"
+  ],
+  "documentationUrl": "https://github.com/qwanghung/throughline#readme",
+  "supportUrl": "https://github.com/qwanghung/throughline/issues",
+  "privacyPolicyUrl": "https://github.com/qwanghung/throughline/blob/main/PRIVACY.md"
 }
