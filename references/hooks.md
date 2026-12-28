@@ -61,7 +61,7 @@ Choose by format:
 | Tagline, bio, doc subtitle, README one-liner | **Close** it in the same sentence | **Problem → named solution → result**: one problem, your named solution, the result that resolves the tension |
 | Doc title, slide title, talk opening, doc intro | **Hold** it open | Trailer: context, a turn, the outcome teased. Don't name or describe the product yet |
 
-One-liner example (closes): "Designers lose rooms they should win. throughline plans the story with you, so the room stays with you."
+One-liner example (closes): "Designers lose rooms they should win. Beamline plans the story with you, so the room stays with you."
 
 ### Elevator-length opening (when asked)
 

@@ -15,10 +15,23 @@ An orphan depends on line width, so you can only find one where the layout is kn
 
 | Where the text lives | Can you see line breaks? | What to do |
 |---|---|---|
-| HTML page or artifact | Yes | Run `scripts/find-orphans.js` in the browser at 375, 768 and 1280 px wide, then fix what it reports |
+| HTML page or artifact | Yes | Measure the last line of every block in the browser at 375, 768 and 1280 px wide (§ How to check a rendered page), then fix what fails |
 | Slides (Figma Slides, a deck) | Yes, fixed width | Check every title and text block in a screenshot, or measure as for HTML if it's a web deck |
 | Figma frames with fixed-width text | Yes | Check in a screenshot. Figma's API doesn't expose line breaks, so look, then fix in the text |
 | Markdown, plain docs, README | No, the width depends on the reader | Prevent: rewrite short headings, and glue words in titles (below) |
+
+## How to check a rendered page
+
+Measure it in the browser. Don't judge by eye from the source. At each width:
+
+1. Take every visible heading, paragraph, list item, table cell, caption, quote and summary. Skip code, and skip a container whose text sits in a child block you're already checking.
+2. Split the block's text into words at the spaces, and find where each word is drawn on the page (its top edge).
+3. Skip blocks with fewer than three words, and blocks where the first and last words share a line.
+4. Count the words that share a line with the last word.
+5. The block fails if that count is under 2 in English, or under 3 in Vietnamese. Use the page's `lang` attribute to tell which.
+6. List each failure with its element, its last line and the start of its text.
+
+If you can't measure the page, look at a screenshot at each width and say in the report that the check was by eye.
 
 ## Default for every HTML page or artifact
 
@@ -53,7 +66,7 @@ Don't glue inside code, URLs, file names or anything a reader might copy.
 ## Process
 
 - **During a write (phase 4):** after the pattern pass, rewrite any title or heading that's likely to strand a word. If the output is HTML or a slide, render it, run the check and fix what it finds.
-- **On request (`/throughline orphans <file or url>`):**
+- **On request (`/beamline orphans <file or url>`):**
   1. Render the piece at the widths that matter (phone, tablet, desktop for web; the real slide size for decks).
   2. List every orphan with its element and its last line.
   3. Fix each one using the order above: rewrite, glue, then CSS.

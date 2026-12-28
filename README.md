@@ -1,4 +1,4 @@
-# throughline
+# Beamline
 
 A Claude skill that helps designers explain their work so people get it, believe it and care about it. It plans with you first, and only writes once you approve the plan. Works in English and Vietnamese.
 
@@ -7,7 +7,7 @@ A Claude skill that helps designers explain their work so people get it, believe
 **Claude Code**
 
 ```bash
-git clone https://github.com/qwanghung/throughline.git ~/.claude/skills/throughline
+git clone https://github.com/qwanghung/throughline.git ~/.claude/skills/beamline
 ```
 
 Start a new session.
@@ -16,7 +16,7 @@ Start a new session.
 
 ## Use
 
-1. Type `/throughline`, or just say "help me pitch this design".
+1. Type `/beamline`, or just say "help me pitch this design".
 2. **Say who it's for.** "My client's Head of Ops." "Designers who care about craft."
 3. **Say the one thing they must believe or do.** One sentence.
 4. **Answer its questions** in your own words. Real moments and real numbers work best. It never makes them up.
@@ -27,19 +27,17 @@ Tip: paste your existing doc or link in step 1, and it fills in most of the plan
 
 ## Other commands
 
-- `/throughline hook <topic>`: just the opening. One-line hooks for your slide or doc title, plus three-beat openings, made for your audience, in the spirit of an elevator pitch or a TED-style talk
-- `/throughline orphans <file or url>`: finds and fixes every word left alone on the last line, in English or Vietnamese
-- `/throughline review <file>`: tells you what's weak, without changing anything
-- `/throughline tighten <file>`: cuts the fluff, keeps the meaning
-- `/throughline adapt <file> vi` (or `en`): rewrites it in the other language
+- `/beamline hook <topic>`: just the opening. One-line hooks for your slide or doc title, plus three-beat openings, made for your audience, in the spirit of an elevator pitch or a TED-style talk
+- `/beamline orphans <file or url>`: finds and fixes every word left alone on the last line, in English or Vietnamese
+- `/beamline review <file>`: tells you what's weak, without changing anything
+- `/beamline tighten <file>`: cuts the fluff, keeps the meaning
+- `/beamline adapt <file> vi` (or `en`): rewrites it in the other language
 
 ## What's inside
 
 - `SKILL.md`: the workflow: audience → conviction → plan → write → refine
 - `references/`: audience card, the six-step outline, hook writing (`hooks.md`), questions that move the needle, value-per-minute rules for cutting, rationale tables, English and Vietnamese writing patterns, orphan fixing (`orphans.md`), formats
-- `scripts/find-orphans.js`: paste into a browser console to list orphaned words on any rendered page
 - `examples/`: a decision pitch (refund flow, in English and Vietnamese) and a real showcase dry run (`04-dry-run-glass-and-light.md`)
-- `INPUTS-NEEDED.md`: what's still to add (real stakeholder profiles, Vietnamese wording to check, real before/after examples)
 
 ## Built on
 
